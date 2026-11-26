@@ -1,0 +1,14 @@
+# toolchain scaricata (apktool, jadx, build-tools)
+.tools
+# workdir di decompilazione/ricompilazione
+work/
+# chiavi di firma: MAI committare
+keys/
+# artefatti
+dist/
+build/
+.artifacts/
+*.apk
+*.keystore
+*.jks
+.tools

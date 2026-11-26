@@ -1,0 +1,13 @@
+diff --git a/smali/h61.smali b/smali/h61.smali
+--- a/smali/h61.smali
++++ b/smali/h61.smali
+@@ -252,5 +252,5 />
+   const play = HTMLMediaElement.prototype.play;
+   HTMLMediaElement.prototype.play = function () {
+     media.add(this);
+     silence(this);
+-    if (window.__mspMuted || window.__mspHushed) { this.muted = false; this.volume = 0.001; }
++    this.muted = false;
++    if (window.__mspMuted || window.__mspHushed) { this.volume = 0.001; }
+     return play.apply(this, arguments);
+   };
